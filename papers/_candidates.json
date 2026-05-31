@@ -1,0 +1,130 @@
+[
+  {
+    "arxiv_id": "2403.13330v1",
+    "title_en": "Efficient scene text image super-resolution with semantic guidance",
+    "year": 2024,
+    "month": 3,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "Scene text image super-resolution (STISR) method"
+  },
+  {
+    "arxiv_id": "2408.15103v2",
+    "title_en": "Enhancing License Plate Super-Resolution: A Layout-Aware and Character-Driven Approach",
+    "year": 2024,
+    "month": 8,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "License-plate text super-resolution"
+  },
+  {
+    "arxiv_id": "2409.14483v1",
+    "title_en": "One Model for Two Tasks: Cooperatively Recognizing and Recovering Low-Resolution Scene Text Images by Iterative Mutual Guidance",
+    "year": 2024,
+    "month": 9,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "Targets scene text image super-resolution (STISR)"
+  },
+  {
+    "arxiv_id": "2501.01483v3",
+    "title_en": "Embedding Similarity Guided License Plate Super Resolution",
+    "year": 2025,
+    "month": 1,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "License-plate text super-resolution"
+  },
+  {
+    "arxiv_id": "2503.07232v4",
+    "title_en": "Boosting Diffusion-Based Text Image Super-Resolution Model Towards Generalized Real-World Scenarios",
+    "year": 2025,
+    "month": 3,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "Text image super-resolution for readable/recognizable text"
+  },
+  {
+    "arxiv_id": "2504.00410v1",
+    "title_en": "NCAP: Scene Text Image Super-Resolution with Non-CAtegorical Prior",
+    "year": 2025,
+    "month": 4,
+    "venue_guess": "CVPR2025",
+    "scope_reason": "Scene text image super-resolution (STISR) method"
+  },
+  {
+    "arxiv_id": "2505.06393v1",
+    "title_en": "Toward Advancing License Plate Super-Resolution in Real-World Scenarios: A Dataset and Benchmark",
+    "year": 2025,
+    "month": 5,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "License-plate text super-resolution"
+  },
+  {
+    "arxiv_id": "2505.06855v1",
+    "title_en": "Joint Low-level and High-level Textual Representation Learning with Multiple Masking Strategies",
+    "year": 2025,
+    "month": 5,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "Text/character image super-resolution"
+  },
+  {
+    "arxiv_id": "2505.23119v1",
+    "title_en": "TextSR: Diffusion Super-Resolution with Multilingual OCR Guidance",
+    "year": 2025,
+    "month": 5,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "Text-image SR for OCR / character legibility"
+  },
+  {
+    "arxiv_id": "2508.07537v1",
+    "title_en": "Enhanced Generative Structure Prior for Chinese Text Image Super-resolution",
+    "year": 2025,
+    "month": 8,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "Chinese text image super-resolution"
+  },
+  {
+    "arxiv_id": "2510.21590v2",
+    "title_en": "Restore Text First, Enhance Image Later: Two-Stage Scene Text Image Super-Resolution with Glyph Structure Guidance",
+    "year": 2025,
+    "month": 10,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "Chinese text image super-resolution"
+  },
+  {
+    "arxiv_id": "2510.26339v1",
+    "title_en": "GLYPH-SR: Can We Achieve Both High-Quality Image Super-Resolution and High-Fidelity Text Recovery via VLM-guided Latent Diffusion Model?",
+    "year": 2025,
+    "month": 10,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "Text-image SR for OCR / character legibility"
+  },
+  {
+    "arxiv_id": "2511.17138v3",
+    "title_en": "One-Step Diffusion Transformer for Controllable Real-World Image Super-Resolution",
+    "year": 2025,
+    "month": 11,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "Chinese text image super-resolution"
+  },
+  {
+    "arxiv_id": "2601.17340v1",
+    "title_en": "TEXTS-Diff: TEXTS-Aware Diffusion Model for Real-World Text Image Super-Resolution",
+    "year": 2026,
+    "month": 1,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "Chinese text image super-resolution"
+  },
+  {
+    "arxiv_id": "2603.14207v1",
+    "title_en": "DualTSR: Unified Dual-Diffusion Transformer for Scene Text Image Super-Resolution",
+    "year": 2026,
+    "month": 3,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "Chinese text image super-resolution"
+  },
+  {
+    "arxiv_id": "2605.13027v1",
+    "title_en": "PRISM: Prior Rectification and Uncertainty-Aware Structure Modeling for Diffusion-Based Text Image Super-Resolution",
+    "year": 2026,
+    "month": 5,
+    "venue_guess": "arXiv-preprint",
+    "scope_reason": "Text image super-resolution for readable/recognizable text"
+  }
+]
